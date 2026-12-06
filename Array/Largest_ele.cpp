@@ -28,29 +28,56 @@
 // }
 
 
+// #include<bits/stdc++.h>
+// using namespace std;
+// int LargestElement(vector<int> Array,int n){
+//   int Largest = Array[0];
+//   for(int i = 0; i<n; i++){
+//     if(Array[i]>Largest){
+//       Largest=Array[i];
+//     }
+   
+//   }
+//    return Largest;
+// }
+
+// int main(){
+//   int n;
+//   cout<<"Enter Size Of An Array"<<endl;
+//   cin>>n;
+//   vector<int> Array(n);
+//   //takiing input
+//   for(int i=0; i<n; i++){
+//   cin>>Array[i];}
+//   cout<<"Largest Element Is" <<LargestElement(Array,n)<<endl;
+
+//   return 0;
+
+// }
+
+
 #include<bits/stdc++.h>
 using namespace std;
-int LargestElement(vector<int> Array,int n){
-  int Largest = Array[0];
-  for(int i = 0; i<n; i++){
-    if(Array[i]>Largest){
-      Largest=Array[i];
-    }
-   
-  }
-   return Largest;
-}
+int largestelement(vector <int> Array ,int n ){
+  int largest = Array[0];
+  for(int i =0; i<n; i++){
+    if(Array[i] > largest){
 
+      largest = Array[i];
+    }
+  }
+  return largest;
+}
 int main(){
   int n;
-  cout<<"Enter Size Of An Array"<<endl;
+  cout<<"enter the size of the array";
   cin>>n;
   vector<int> Array(n);
-  //takiing input
-  for(int i=0; i<n; i++){
-  cin>>Array[i];}
-  cout<<"Largest Element Is" <<LargestElement(Array,n)<<endl;
-
-  return 0;
+  // taking input
+ for(int i = 0; i<n; i++){
+  cin>>Array[i];
+ }
+ cout<<"Largest element is "<<largestelement(Array,n)<<endl;
+ return 0;
 
 }
